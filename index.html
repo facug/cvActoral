@@ -163,6 +163,22 @@
   }
   .about p { margin: 0 0 14px; }
 
+  /* ---------- Datos técnicos ---------- */
+  .tech { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+  .tech-card {
+    background: var(--bg-2); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 22px 24px;
+  }
+  .tech-card h3 { font-size: 1.2rem; margin-bottom: 14px; }
+  .facts { margin: 0; display: grid; grid-template-columns: auto 1fr; gap: 10px 18px; }
+  .facts dt { color: var(--text-muted); font-size: .92rem; }
+  .facts dd { margin: 0; font-weight: 600; }
+  .chips { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
+  .chips li {
+    padding: 6px 14px; border-radius: 12px; font-size: .92rem;
+    background: var(--accent-soft); color: var(--text); border: 1px solid rgba(184,50,61,.35);
+  }
+
   /* ---------- Listas desplegables ---------- */
   .toolbar { display: flex; justify-content: flex-end; margin-bottom: 14px; }
   .link-btn {
@@ -232,6 +248,7 @@
     <ul>
       <li><a href="#book">Book</a></li>
       <li><a href="#sobre-mi">Sobre mí</a></li>
+      <li><a href="#datos">Datos técnicos</a></li>
       <li><a href="#teatro">Teatro</a></li>
       <li><a href="#formacion">Formación</a></li>
       <li><a href="#contacto">Contacto</a></li>
@@ -282,6 +299,33 @@
       <p>Descubrí mi amor por el escenario gracias al clown, disciplina que aprendí y entreno en el Espacio Aguirre.</p>
       <p>Tengo experiencia en danza contemporánea y acrobacia, disciplinas que ejerzo todos los días. Experimenté un tiempo la escena y quiero expandirme y ganar experiencia.</p>
       <p>Tengo mucho amor por el oficio y el teatro, y estoy lleno de ganas de aprender.</p>
+    </div>
+  </section>
+
+  <!-- DATOS TÉCNICOS -->
+  <section class="sec wrap" id="datos" aria-labelledby="datos-title">
+    <div class="sec-title"><h2 id="datos-title">Datos técnicos</h2></div>
+    <div class="tech">
+      <div class="tech-card">
+        <h3>Datos</h3>
+        <dl class="facts">
+          <dt>Altura</dt><dd>1,78 m</dd>
+          <dt>Idiomas</dt><dd>Castellano nativo · Inglés bilingüe</dd>
+          <dt>Licencia de conducir</dt><dd>Sí</dd>
+        </dl>
+      </div>
+      <div class="tech-card">
+        <h3>Habilidades</h3>
+        <ul class="chips">
+          <li>Clown</li>
+          <li>Danza contemporánea</li>
+          <li>Acrobacia de piso y combinada (saltos, tumbos, verticales)</li>
+          <li>Kung fu: combate escénico y coreografía de peleas</li>
+          <li>Malabares con bastón de contact</li>
+          <li>Buen ritmo</li>
+          <li>Gran expresividad facial</li>
+        </ul>
+      </div>
     </div>
   </section>
 
